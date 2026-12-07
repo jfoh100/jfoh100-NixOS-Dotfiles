@@ -12,8 +12,8 @@
       rm = "rm -i";
       cp = "cp -i";
       mv = "mv -i";
-      flake-update = "sudo nix flake update --flake /etc/nixos";
-      nrs = "sudo nixos-rebuild switch --flake /etc/nixos#nix";
+      flake-update = "sudo nix flake update --flake /home/Joel/Nixos-dotfiles";
+      nrs = "sudo nixos-rebuild switch --flake /home/Joel/Nixos-dotfiles#nix";
     };
     initExtra = ''
       export PS1='\[\e[96;1m\]\u\[\e[0;38;5;74m\]@\[\e[38;5;74;4;53m\]\h \W\[\e[0m\] \$~ '
@@ -30,8 +30,8 @@
       rm = "rm -i";
       cp = "cp -i";
       mv = "mv -i";
-      flake-update = "sudo nix flake update --flake /etc/nixos";
-      nrs = "sudo nixos-rebuild switch --flake /etc/nixos#nix";
+      flake-update = "sudo nix flake update --flake /home/Joel/Nixos-dotfiles";
+      nrs = "sudo nixos-rebuild switch --flake /home/Joel/Nixos-dotfiles#nix";
     };
   };
 
@@ -47,7 +47,7 @@
     '';
   };
 
-  home.file.".config/qtile".source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/HomeManager-dotfiles/qtile";
+  home.file.".config/qtile".source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/Nixos-dotfiles/HomeManager/HomeManager-dotfiles/qtile";
 
   home.packages = with pkgs; [
     bat

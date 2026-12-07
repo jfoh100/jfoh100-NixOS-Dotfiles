@@ -25,7 +25,7 @@
             useUserPackages = true;
             useGlobalPkgs = true;
             backupFileExtension = "backup";
-            users.Joel = import ./home.nix;
+            users.Joel = import ./HomeManager/home.nix;
           };
         }
       ];
